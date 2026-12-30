@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="90%" alt="" />
+  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="95%" alt="" />
 
   <br/><br/>
 
