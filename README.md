@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="75%" alt="sakura banner" />
+  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="100%" alt="" />
 
   <br/><br/>
 
